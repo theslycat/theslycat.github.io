@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>线性代数 PPT 定理与例题整理 · HAPPYsalt</title>
+<meta name="description" content="线性代数 PPT 定理与例题整理 来源： 《线性代数（4.1 n 维向量及其运算）》第十讲（宫丰奎，通信工程学院 ISN 国重 Hercules课题组），共 49 页 《第三章 第 2 节》（3.2 矩阵秩的性质 + 3.3 线性方程组的解），共 28 页 说明：两份 PPT 的">
+<meta property="og:title" content="线性代数 PPT 定理与例题整理 · HAPPYsalt">
+<meta property="og:description" content="线性代数 PPT 定理与例题整理 来源： 《线性代数（4.1 n 维向量及其运算）》第十讲（宫丰奎，通信工程学院 ISN 国重 Hercules课题组），共 49 页 《第三章 第 2 节》（3.2 矩阵秩的性质 + 3.3 线性方程组的解），共 28 页 说明：两份 PPT 的">
+<meta property="og:type" content="website">
+<link rel="icon" href="/avatar.svg">
+<link rel="alternate" type="application/rss+xml" title="HAPPYsalt" href="/feed.xml">
+<link rel="stylesheet" href="/style.css">
+
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="/">
+      <img src="/avatar.svg" alt="avatar" width="44" height="44">
+      <span class="brand-text">
+        <span class="brand-title">HAPPYsalt</span>
+        <span class="brand-tagline">学习 运动 生活</span>
+      </span>
+    </a>
+    <nav class="nav">
+        <a href="/">BLOG</a>
+        <a href="/archive/">ARCHIVE</a>
+        <a href="/tags/">TAGS</a>
+        <a href="/about/">ABOUT</a>
+        <a href="/feed.xml">RSS</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+<article>
+  <header class="article-header">
+    <h1 class="article-title">线性代数 PPT 定理与例题整理</h1>
+    <div class="article-meta">
+      <time datetime="2026-11-05">2026-11-05</time>
+      <span>·</span><span>16 MIN READ</span>
+      
+    </div>
+  </header>
+  <div class="prose"><h1>线性代数 PPT 定理与例题整理</h1>
+<blockquote>
+<p>来源：</p>
+<ol>
+<li>《线性代数（4.1 n 维向量及其运算）》第十讲（宫丰奎，通信工程学院 ISN 国重 Hercules课题组），共 49 页</li>
+<li>《第三章 第 2 节》（3.2 矩阵秩的性质 + 3.3 线性方程组的解），共 28 页</li>
+</ol>
+<p>说明：两份 PPT 的公式均为 MathType OLE 对象，本文档由公式对象（MTEF 流 / WMF / EMF 渲染）逐页恢复。
+个别动画分步展示的题面无法百分之百复原，已用「※」标注。</p>
+</blockquote>
+<hr>
+<h1>一、4-1 n 维向量及其运算（第十讲）——回顾复习</h1>
+<h2>1. 定义与知识要点</h2>
+<p><strong>定义 3.1</strong>：$n$ 个有次序的数 $a_1, a_2, \cdots, a_n$ 组成的数组称为 <strong>n 维向量</strong>，$a_i$ 称为向量的第 $i$ 个分量。</p>
+<ul>
+<li>分量全为实数的向量称为 <strong>实向量</strong>；</li>
+<li>分量全为复数的向量称为 <strong>复向量</strong>。</li>
+</ul>
+<p><strong>要点</strong>：</p>
+<ul>
+<li>向量是特殊的矩阵（只有一行或只有一列）；矩阵的所有运算准则（加減、数乘、转置、乘积、可逆、行列式）同样适用于向量。</li>
+<li>$Ax=b$ 中：$b$ 为常数列向量，$x$ 为未知数列向量。</li>
+<li>矩阵按行、按列分块：$A=(\hat a_1,\hat a_2,\hat a_3,\hat a_4)$（按列分块）等表示法。</li>
+</ul>
+<h2>2. 例题</h2>
+<h3>例1（计算乘积）</h3>
+<p>计算下列乘积：</p>
+<p><strong>(1)</strong> 列向量 × 行向量：</p>
+<p>$$\begin{pmatrix}2\-2\3\end{pmatrix}(1\ \ 2)=\begin{pmatrix}2&amp;4\-2&amp;-4\3&amp;6\end{pmatrix}$$</p>
+<p>结论：列 × 行得到<strong>矩阵</strong>。</p>
+<p><strong>(2)</strong> 行 × 列型乘积，结果为 $B=(18\ \ 6)$（即 $B^T=(18,6)^T$ 为列向量形式）。</p>
+<p>※ 第 (2) 小题题面为动画分步展示（系数 $2\times,\ -2\times,\ 3\times$ 逐步组合），完整题面无法从文件中恢复，以课件原动画为准。</p>
+<h3>例2（分块矩阵乘法，选择题）</h3>
+<p>设 $n$ 阶矩阵 $A$ 与 $B$ 的分块矩阵为 $A=(\alpha_1,\alpha_2,\cdots,\alpha_n)$（按列分块），$B=\begin{pmatrix}\beta_1\ \beta_2\ \vdots\ \beta_n\end{pmatrix}$（按行分块），则关于分块矩阵乘积<strong>不能成立</strong>的等式是（　C　）。</p>
+<ul>
+<li>(A) $\ (\alpha_1,\alpha_2,\cdots,\alpha_n)\begin{pmatrix}\beta_1\ \beta_2\ \vdots\ \beta_n\end{pmatrix}=\sum\limits_{k=1}^{n}\alpha_k\beta_k$ （成立）</li>
+<li>(B) $\ B(\alpha_1,\alpha_2,\cdots,\alpha_n)=(B\alpha_1,B\alpha_2,\cdots,B\alpha_n)$ （成立）</li>
+<li>(C) $\ (\alpha_1,\alpha_2,\cdots,\alpha_n)B=(\alpha_1 B,\alpha_2 B,\cdots,\alpha_n B)$ <strong>（不成立）</strong>：$\alpha_i$ 为 $n\times 1$ 列向量，$\alpha_iB$ 维度不符</li>
+<li>(D) $\ \begin{pmatrix}\beta_1\ \beta_2\ \vdots\ \beta_n\end{pmatrix}(\alpha_1,\alpha_2,\cdots,\alpha_n)=\begin{pmatrix}\beta_1\alpha_1&amp;\cdots&amp;\beta_1\alpha_n\ \vdots&amp;\ddots&amp;\vdots\ \beta_n\alpha_1&amp;\cdots&amp;\beta_n\alpha_n\end{pmatrix}$ （成立）</li>
+</ul>
+<h3>例3（矩阵多项式求值）</h3>
+<p>设 $\alpha=\begin{pmatrix}1\2\3\end{pmatrix}$，$\beta=\begin{pmatrix}2\-2\1\end{pmatrix}$，$A=(\alpha\alpha^T)^2$，若 $f(x)=x^TAx$，则 $f(\beta)=$ ＿＿＿。</p>
+<p><strong>解</strong>：$A=(\alpha\alpha^T)^2=\alpha(\alpha^T\alpha)\alpha^T=14,\alpha\alpha^T$，故</p>
+<p>$$f(\beta)=\beta^TA\beta=14,(\alpha^T\beta)^2=14\times(2-4+3)^2=\boxed{14}$$</p>
+<p>（其中 $\alpha^T\beta=1$，$\alpha^T\alpha=14$。）</p>
+<h3>例4（秩 1 结构）</h3>
+<p>设 $A$ 的元素形如 $a_i b_j$（即 $A=(a_1,a_2,a_3)^T(b_1,b_2,b_3)=\alpha\beta^T$ 的列 × 行结构），求 $R(A)$。</p>
+<p><strong>解</strong>：$A$ 可分解为一个列向量与一个行向量的乘积 $A=\alpha\beta^T$，故当 $A\neq O$ 时 $R(A)=1$。</p>
+<p>※ 本题为动画分步展示（逐列写出 $a_i\beta$ 结构），题面细节以原课件为准。</p>
+<h3>例5（对称性与正交投影矩阵）</h3>
+<p>设列向量 $x=(x_1,x_2,\cdots,x_n)^T$ 满足 $x^Tx=1$，$E$ 为 $n$ 阶单位阵，$H=E-2xx^T$。试证明 $H$ 是对称阵，且 $HH^T=E$。</p>
+<p><strong>证明</strong>：</p>
+<ul>
+<li>$H^T=(E-2xx^T)^T=E-2(xx^T)^T=E-2xx^T=H$，即 $H$ 是对称阵。</li>
+<li>$HH^T=(E-2xx^T)^2=E^2-4xx^T+4xx^Txx^T=E-4xx^T+4x(x^Tx)x^T=E-4xx^T+4xx^T=E$。∎</li>
+</ul>
+<h3>例6（行列式按列拆分，2 阶）</h3>
+<p>已知 $B=(\alpha_1,\alpha_2)$ 且 $|B|=|\alpha_1,\alpha_2|=-2$，$A=(2\alpha_1+\alpha_2,\ \alpha_1-\alpha_2)$，求 $|A|$。</p>
+<p><strong>解</strong>：
+$$|A|=|2\alpha_1+\alpha_2,\ \alpha_1-\alpha_2|=|2\alpha_1,\ \alpha_1-\alpha_2|+|\alpha_2,\ \alpha_1-\alpha_2|$$
+$$=2|\alpha_1,\ -\alpha_2|+|\alpha_2,\ \alpha_1|=-2|\alpha_1,\alpha_2|-|\alpha_1,\alpha_2|=-3|\alpha_1,\alpha_2|=-3\times(-2)=\boxed{6}$$</p>
+<h3>例7（行列式按列拆分，3 阶）</h3>
+<p>设 $|A|=|\alpha_1,\alpha_2,\alpha_3|=1$，$B=(\alpha_1+\alpha_2+\alpha_3,\ \alpha_1+2\alpha_2+4\alpha_3,\ \alpha_1+3\alpha_2+9\alpha_3)$，求 $|B|$。</p>
+<p><strong>解</strong>（课件用列变换逐步化简）：
+$$|B|=\big|\alpha_1+\alpha_2+\alpha_3,\ \alpha_1+2\alpha_2+4\alpha_3,\ \alpha_1+3\alpha_2+9\alpha_3\big|$$
+$$\xrightarrow{c_2-c_1,\ c_3-c_2}=\big|\alpha_1+\alpha_2+\alpha_3,\ \alpha_2+3\alpha_3,\ \alpha_2+5\alpha_3\big|$$
+$$\xrightarrow{c_3-c_2}=\big|\alpha_1+\alpha_2+\alpha_3,\ \alpha_2+3\alpha_3,\ 2\alpha_3\big|\ \longrightarrow\ \big|\alpha_1,\ \alpha_2,\ 2\alpha_3\big|=2|\alpha_1,\alpha_2,\alpha_3|=2|A|=2$$</p>
+<p><strong>另一看法</strong>：$B=A\cdot V$，其中 $V=\begin{pmatrix}1&amp;1&amp;1\1&amp;2&amp;3\1&amp;4&amp;9\end{pmatrix}$ 为范德蒙德型矩阵，$|V|=(2-1)(3-1)(3-2)=2$，故 $|B|=|A||V|=2$。</p>
+<h3>例8（行列式拆分，4 阶，经典题）</h3>
+<p>设 4 阶矩阵 $A=(\alpha,\gamma_2,\gamma_3,\gamma_4)$，$B=(\beta,\gamma_2,\gamma_3,\gamma_4)$，其中 $\alpha,\beta,\gamma_2,\gamma_3,\gamma_4$ 均为 4 维列向量，且 $|A|=2$，$|B|=3$，求 $|A+B|$。</p>
+<p><strong>解</strong>：$A+B=(\alpha+\beta,\ 2\gamma_2,\ 2\gamma_3,\ 2\gamma_4)$，</p>
+<p>$$|A+B|=2^3\big(|\alpha,\gamma_2,\gamma_3,\gamma_4|+|\beta,\gamma_2,\gamma_3,\gamma_4|\big)=8(|A|+|B|)=8\times5=\boxed{40}$$</p>
+<h3>例9（考研试题：秩）</h3>
+<p>设 $\alpha$ 为 $n$ 维列向量，$\alpha^T\alpha=1$，矩阵 $A=E-\alpha\alpha^T$，其中 $E$ 为 $n$ 阶单位阵。证明 $R(A)&lt;n$。</p>
+<p><strong>证法一</strong>：因为 $\alpha^T\alpha=1$，所以 $\alpha$ 为 $n$ 维非零列向量。
+$A\alpha=E\alpha-\alpha\alpha^T\alpha=\alpha-\alpha(\alpha^T\alpha)=\alpha-\alpha=0$，即 $A\alpha=0$。
+齐次线性方程组 $Ax=0$ 有非零解，因此 $|A|=0$，即 $R(A)&lt;n$。</p>
+<p><strong>证法二</strong>：$A^2=(E-\alpha\alpha^T)^2=E-2\alpha\alpha^T+\alpha(\alpha^T\alpha)\alpha^T=E-\alpha\alpha^T=A$，
+即 $A^2-A=0$，$A(A-E)=0$，由秩的性质 9 得 $R(A)+R(A-E)\le n$；
+又 $A-E=-\alpha\alpha^T$，$\alpha$ 为非零列向量，$R(\alpha\alpha^T)=R(A-E)=1$，故 $R(A)&lt;n$。∎</p>
+<h3>例10（选择题：分块矩阵的秩与方程组）</h3>
+<p>设 $A$ 是 $n$ 阶矩阵，$\alpha$ 是 $n$ 维列向量，若 $R\begin{pmatrix}A&amp;\alpha\ \alpha^T&amp;0\end{pmatrix}=R(A)$，则线性方程组（　　）。</p>
+<ul>
+<li>(A) $Ax=\alpha$ 必有无穷多个解</li>
+<li>(B) $Ax=\alpha$ 必有唯一解</li>
+<li>(C) $\begin{pmatrix}A&amp;\alpha\ \alpha^T&amp;0\end{pmatrix}\begin{pmatrix}x\y\end{pmatrix}=0$ 仅有零解</li>
+<li>(D) $\begin{pmatrix}A&amp;\alpha\ \alpha^T&amp;0\end{pmatrix}\begin{pmatrix}x\y\end{pmatrix}=0$ 必有非零解</li>
+</ul>
+<p><strong>简析</strong>：记 $M=\begin{pmatrix}A&amp;\alpha\ \alpha^T&amp;0\end{pmatrix}$ 为 $n+1$ 阶矩阵，$R(M)=R(A)\le n&lt;n+1$（未知数个数），故 $Mz=0$ 必有非零解，选 <strong>(D)</strong>；同时 $R(A,\alpha)\le R(M)=R(A)$ 得 $Ax=\alpha$ 有解，但解的个数不确定，(A)(B) 不对。</p>
+<h3>例11（等价标准形的应用，15 分题）</h3>
+<p>设 $A$ 为 $n$ 阶矩阵，证明：</p>
+<ol>
+<li>$A$ 可表示为一个<strong>可逆矩阵 $B$</strong> 与一个<strong>对称矩阵 $C$</strong> 的乘积；</li>
+<li>若 $A$ 的秩为 1，则 $A$ 可表示为一个<strong>列向量</strong>与一个<strong>行向量</strong>的乘积。
+（提示：用矩阵的等价标准形）</li>
+</ol>
+<p><strong>证明</strong>：
+(1) 设 $A$ 的秩为 $r$，则 $A$ 的等价标准形为 $\begin{pmatrix}E_r&amp;O\O&amp;O\end{pmatrix}$，即存在可逆阵 $P,Q$ 使
+$$A=P\begin{pmatrix}E_r&amp;O\O&amp;O\end{pmatrix}Q$$
+令 $B=P(Q^T)^{-1}$（可逆），$C=Q^T\begin{pmatrix}E_r&amp;O\O&amp;O\end{pmatrix}Q$（对称），则
+$$A=P(Q^T)^{-1}\cdot Q^T\begin{pmatrix}E_r&amp;O\O&amp;O\end{pmatrix}Q=BC$$</p>
+<p>(2) 因 $A$ 的秩为 1，所以 $A$ 的等价标准形为 $\begin{pmatrix}1&amp;O\O&amp;O\end{pmatrix}$，即
+$$A=P\begin{pmatrix}1&amp;O\O&amp;O\end{pmatrix}Q=P\begin{pmatrix}1\O\end{pmatrix}\big(1\ \ O\big)Q$$
+令列向量 $\alpha=P\begin{pmatrix}1\O\end{pmatrix}$、行向量 $\beta^T=(1\ \ O)Q$，则 $A=\alpha\beta^T$。∎</p>
+<h3>例12（选择题：行满秩必有解）</h3>
+<p>非齐次线性方程组 $Ax=b$，其中 $A$ 是 $m\times n$ 矩阵，且 $R(A)=r$。则（　B　）</p>
+<ul>
+<li>(A) 当 $m=n$ 时方程组有解</li>
+<li>(B) 当 $m=r$ 时方程组有解 ✓</li>
+<li>(C) 当 $m&lt;n$ 时方程组有解</li>
+<li>(D) 当 $m&gt;n$ 时方程组无解</li>
+</ul>
+<p><strong>证明要点（行满秩 ⇒ 有解）</strong>：$R(A)=r=m$ 时，
+$$m=R(A)\le R(A,b)\le \min{m,,n+1}\le m \Rightarrow R(A,b)=m=R(A)$$
+故方程组必有解。</p>
+<h3>例13（选择题：解的关系）</h3>
+<p>设 $A$ 为 $m\times n$ 矩阵，$b$ 是非零 $m$ 维列向量，分析以下 4 个命题并确定（　B　）：</p>
+<ol>
+<li>若 $Ax=b$ 有唯一解，则 $Ax=0$ 只有零解 ✓</li>
+<li>若 $Ax=b$ 有无穷组解，则 $Ax=0$ 有非零解 ✓</li>
+<li>若 $Ax=0$ 只有零解，则 $Ax=b$ 有唯一解 ✗（$Ax=b$ 可能无解）</li>
+<li>若 $Ax=0$ 有非零解，则 $Ax=b$ 有无穷多组解 ✗（$Ax=b$ 可能无解）</li>
+</ol>
+<ul>
+<li>(A) 只有①正确　(B) 只有①和②正确 ✓　(C) 只有①、②和③正确　(D) 4 个命题都正确</li>
+</ul>
+<blockquote>
+<p>另外，第 28–31、36–39、42–44 页为<strong>作业讲解</strong>（题目为扫描截图，含两处被批注&quot;不严密！&quot;&quot;严重的概念错误&quot;的作业），此处不逐题转录。
+&quot;学在西电测试 10.1–10.7&quot; 为随堂测验（截图形式）。</p>
+</blockquote>
+<hr>
+<h1>二、第三章 第 2 节</h1>
+<h2>3.2 矩阵秩的性质（定理汇总）</h2>
+<p>设 $A$ 为 $m\times n$ 矩阵，$B$ 为 $n\times s$ 矩阵：</p>
+<ol>
+<li>$0\le R(A_{m\times n})\le \min{m,n}$</li>
+<li>$R(A^T)=R(A)$</li>
+<li>设 $k\neq 0$，则 $R(kA)=R(A)$</li>
+<li>若 $P$、$Q$ 可逆，则 $R(A)=R(PA)=R(AQ)=R(PAQ)$</li>
+<li>$\max{R(A),R(B)}\le R(A,B)\le R(A)+R(B)$；特别地，当 $B=b$ 为非零列向量时，$R(A)\le R(A,b)\le R(A)+1$</li>
+<li>$R(A_{m\times n}+B_{m\times n})\le R(A)+R(B)$</li>
+<li>$R(AB)\le \min{R(A),R(B)}$</li>
+<li>$R(AB)\ge R(A)+R(B)-n$</li>
+<li>若 $AB=O$，则 $R(A)+R(B)\le n$</li>
+</ol>
+<h3>性质 5 的证明</h3>
+<ul>
+<li>左边：$A$、$B$ 的最高阶非零子式总是 $(A,B)$ 的非零子式，故 $\max{R(A),R(B)}\le R(A,B)$。</li>
+<li>右边：设 $R(A)=r$，$R(B)=s$，$U_1,U_2$ 分别是 $A^T,B^T$ 的行最简形，则 $(A,B)$ 经初等列变换化为 $\begin{pmatrix}U\U\end{pmatrix}$ 型，$R(A,B)=R\begin{pmatrix}U\U\end{pmatrix}\le r+s=R(A)+R(B)$。</li>
+</ul>
+<h3>性质 6 的证明</h3>
+<p>将 $A,B$ 按列分块 $A=(a_1,\cdots,a_n)$，$B=(b_1,\cdots,b_n)$，则
+$(A+B,\ B)$ 可经初等列变换化为 $(A,\ B)$，故
+$$R(A+B)\le R(A+B,\ B)=R(A,\ B)\le R(A)+R(B)$$</p>
+<h3>性质 7 的证明</h3>
+<p>由分块乘法 $(A,\ O)\begin{pmatrix}E&amp;B\ O&amp;E\end{pmatrix}=(A,\ AB)$ 得 $R(AB)\le R(A,\ AB)=R(A,\ O)=R(A)$；
+再由性质 2：$R(AB)=R((AB)^T)=R(B^TA^T)\le R(B^T)=R(B)$。故 $R(AB)\le\min{R(A),R(B)}$。</p>
+<h3>性质 8 的证明</h3>
+<p>设 $R(B)=r$，存在可逆阵 $P,Q$ 使 $B=P\begin{pmatrix}E_r&amp;O\O&amp;O\end{pmatrix}Q$。记 $AP=(P_1,P_2)$（$P_1$ 为 $n\times r$ 矩阵），则
+$$AB=AP\begin{pmatrix}E_r&amp;O\O&amp;O\end{pmatrix}Q=(P_1,\ O),Q,\quad R(AB)=R(P_1)$$
+由性质 1、4、5：$R(A)=R(AP)=R((P_1,P_2))\le R(P_1)+R(P_2)\le R(P_1)+n-r$，
+即 $R(P_1)\ge R(A)+r-n$，所以 $R(AB)\ge R(A)+R(B)-n$。∎</p>
+<h3>例（幂等矩阵的秩）</h3>
+<p>设 $n$ 阶矩阵 $A$ 满足 $A^2=A$，证明 $R(A)+R(A-E)=n$。</p>
+<p><strong>证明</strong>：由 $A^2=A$ 得 $A(A-E)=O$，由性质 9 得 $R(A)+R(A-E)\le n$；
+又 $A+(E-A)=E$，由性质 6 得 $R(A)+R(E-A)\ge R(E)=n$，即 $R(A)+R(A-E)\ge n$。
+两式结合即得 $R(A)+R(A-E)=n$。∎</p>
+<h3>例（2017 年考研题，同第十讲例9）</h3>
+<p>设 $\alpha$ 为 $n$ 维列向量，$\alpha^T\alpha=1$，$A=E-\alpha\alpha^T$。证明 $R(A)&lt;n$。</p>
+<ul>
+<li>方法一：$A\alpha=0$（$\alpha\neq 0$），$Ax=0$ 有非零解 ⇒ $|A|=0$ ⇒ $R(A)&lt;n$。</li>
+<li>方法二：$A^2=A\Rightarrow A(A-E)=O\Rightarrow R(A)+R(A-E)\le n$，而 $A-E=\alpha\alpha^T$（$R=1$），故 $R(A)&lt;n$。</li>
+</ul>
+<h3>例（学在西电 9.1：伴随矩阵的秩）</h3>
+<p>对 $n$ 阶矩阵 $A$：</p>
+<ol>
+<li>当 $R(A)=n$ 时，$R(A^*)=n$；</li>
+<li>当 $R(A)=n-1$ 时，$R(A^*)=1$；</li>
+<li>当 $R(A)&lt;n-1$ 时，$R(A^*)=0$。</li>
+</ol>
+<p><strong>(2) 的证明</strong>：当 $R(A)=n-1$ 时，$|A|=0$，且 $A$ 有一个 $n-1$ 阶子式非零，故 $A^<em>\neq O$，$R(A^</em>)\ge 1$；
+又 $AA^<em>=|A|E=O$，由性质 9 得 $R(A)+R(A^</em>)\le n$，即 $R(A^<em>)\le n-(n-1)=1$。
+故 $R(A^</em>)=1$。∎</p>
+<h2>3.3 线性方程组的解</h2>
+<h3>一、理论结果（定理）</h3>
+<p><strong>定理（齐次方程组有非零解的判定）</strong>：$n$ 元齐次线性方程组 $A_{m\times n}x=0$ 有非零解的充分必要条件是 $R(A)&lt;n$。</p>
+<p><strong>推论 1</strong>：$n$ 元齐次线性方程组 $A_{m\times n}x=0$ 只有零解的充分必要条件是系数矩阵的秩 $R(A)=n$。</p>
+<p><strong>推论 2</strong>：$n$ 元非齐次线性方程组 $A_{m\times n}x=b$（$B=(A,b)$ 为增广矩阵）：</p>
+<ol>
+<li>有唯一解的充要条件是 $R(A)=R(B)=n$；</li>
+<li>有无穷个解的充要条件是 $R(A)=R(B)&lt;n$。</li>
+</ol>
+<p><strong>定理（解的结构）</strong>：方程组有解时，通解中含有 $n-r$ 个任意常数（其中 $r=R(A)$），即自由未知量个数为 $n-r$。</p>
+<p><strong>解法</strong>：</p>
+<ul>
+<li>齐次方程组：系数矩阵化成行最简形矩阵，便可写出其通解。</li>
+<li>非齐次方程组：增广矩阵化成行阶梯形矩阵判断是否有解；若有解，化成行最简形矩阵写出通解。</li>
+</ul>
+<h3>二、例题</h3>
+<h4>例1（齐次方程组求解）</h4>
+<p>求解齐次线性方程组
+$$\begin{cases}x_1+2x_2+2x_3+x_4=0\ 2x_1+x_2-2x_3-2x_4=0\ x_1-x_2-4x_3-3x_4=0\end{cases}$$</p>
+<p><strong>解</strong>：$A=\begin{pmatrix}1&amp;2&amp;2&amp;1\2&amp;1&amp;-2&amp;-2\1&amp;-1&amp;-4&amp;-3\end{pmatrix}\xrightarrow{r}\begin{pmatrix}1&amp;0&amp;-2&amp;-5/3\0&amp;1&amp;2&amp;4/3\0&amp;0&amp;0&amp;0\end{pmatrix}$</p>
+<p>$$\therefore \begin{cases}x_1=2x_3+\frac{5}{3}x_4\ x_2=-2x_3-\frac{4}{3}x_4\end{cases}$$
+令 $x_3=c_1,\ x_4=c_2$，通解为
+$$\begin{pmatrix}x_1\x_2\x_3\x_4\end{pmatrix}=c_1\begin{pmatrix}2\-2\1\0\end{pmatrix}+c_2\begin{pmatrix}5/3\-4/3\0\1\end{pmatrix}\quad(c_1,c_2\text{ 为任意实数})$$</p>
+<h4>例2（非齐次方程组无解）</h4>
+<p>求解非齐次线性方程组
+$$\begin{cases}x_1-2x_2+3x_3-x_4=1\ 3x_1-x_2+5x_3-3x_4=2\ 2x_1+x_2+2x_3-2x_4=3\end{cases}$$</p>
+<p><strong>解</strong>：对增广矩阵 $B$ 进行初等行变换：
+$$B=\begin{pmatrix}1&amp;-2&amp;3&amp;-1&amp;1\3&amp;-1&amp;5&amp;-3&amp;2\2&amp;1&amp;2&amp;-2&amp;3\end{pmatrix}\sim\begin{pmatrix}1&amp;-2&amp;3&amp;-1&amp;1\0&amp;5&amp;-4&amp;0&amp;-1\0&amp;0&amp;0&amp;0&amp;2\end{pmatrix}$$
+出现 $0=2$ 矛盾行，故 $R(A)=2\neq R(B)=3$，<strong>方程组无解</strong>。</p>
+<h4>例3（非齐次方程组的通解）</h4>
+<p>求解非齐次方程组
+$$\begin{cases}x_1-x_2-x_3+x_4=0\ x_1-x_2+x_3-3x_4=1\ x_1-x_2-2x_3+3x_4=-\tfrac12\end{cases}$$</p>
+<p><strong>解</strong>：$B=\begin{pmatrix}1&amp;-1&amp;-1&amp;1&amp;0\1&amp;-1&amp;1&amp;-3&amp;1\1&amp;-1&amp;-2&amp;3&amp;-\tfrac12\end{pmatrix}\sim\begin{pmatrix}1&amp;-1&amp;-1&amp;1&amp;0\0&amp;0&amp;2&amp;-4&amp;1\0&amp;0&amp;0&amp;0&amp;0\end{pmatrix}\sim\begin{pmatrix}1&amp;-1&amp;0&amp;-1&amp;\tfrac12\0&amp;0&amp;1&amp;-2&amp;\tfrac12\0&amp;0&amp;0&amp;0&amp;0\end{pmatrix}$</p>
+<p>$R(A)=R(B)=2&lt;4$，有无穷多解：
+$$\begin{cases}x_1=x_2+x_4+\tfrac12\ x_3=2x_4+\tfrac12\end{cases}$$
+令 $x_2=c_1,\ x_4=c_2$，通解为
+$$\begin{pmatrix}x_1\x_2\x_3\x_4\end{pmatrix}=c_1\begin{pmatrix}1\1\0\0\end{pmatrix}+c_2\begin{pmatrix}1\0\2\1\end{pmatrix}+\begin{pmatrix}1/2\0\1/2\0\end{pmatrix}\quad(c_1,c_2\text{ 为任意实数})$$</p>
+<h4>例4（含参数 λ 的讨论题）</h4>
+<p>$\lambda$ 取何值时，方程组
+$$\begin{cases}\lambda x_1+x_2+x_3=1\ x_1+\lambda x_2+x_3=\lambda\ x_1+x_2+\lambda x_3=\lambda\end{cases}$$
+无解？有唯一解？有无穷多解？并求通解。</p>
+<p><strong>解</strong>：对增广矩阵 $B=(A,b)$ 作初等行变换：
+$$B=\begin{pmatrix}\lambda&amp;1&amp;1&amp;1\1&amp;\lambda&amp;1&amp;\lambda\1&amp;1&amp;\lambda&amp;\lambda\end{pmatrix}\sim\begin{pmatrix}1&amp;1&amp;\lambda&amp;\lambda^2\0&amp;\lambda-1&amp;1-\lambda&amp;\lambda-\lambda^2\0&amp;0&amp;(1-\lambda)(2+\lambda)&amp;(1-\lambda)(1+\lambda)^2\end{pmatrix}$$</p>
+<p><strong>(1) 当 $\lambda=1$</strong>：$B\sim\begin{pmatrix}1&amp;1&amp;1&amp;1\0&amp;0&amp;0&amp;0\0&amp;0&amp;0&amp;0\end{pmatrix}$，$R(A)=R(B)=1&lt;3$，有无穷多解：
+$$\begin{cases}x_1=1-c_1-c_2\ x_2=c_1\ x_3=c_2\end{cases}\quad(c_1,c_2\text{ 为任意实数})$$
+即 $x=(1,0,0)^T+c_1(-1,1,0)^T+c_2(-1,0,1)^T$。</p>
+<p><strong>(2) 当 $\lambda\neq 1$ 且 $\lambda\neq -2$</strong>：$R(A)=R(B)=3$，有<strong>唯一解</strong>：
+$$x_1=-\frac{\lambda+1}{\lambda+2},\quad x_2=\frac{1}{\lambda+2},\quad x_3=\frac{(\lambda+1)^2}{\lambda+2}$$</p>
+<p><strong>(3) 当 $\lambda=-2$</strong>：$B\sim\begin{pmatrix}1&amp;1&amp;-2&amp;4\0&amp;1&amp;-1&amp;2\0&amp;0&amp;0&amp;1\end{pmatrix}$，$R(A)\neq R(B)$，<strong>无解</strong>。</p>
+<h3>三、小结（齐次 vs 非齐次）</h3>
+<table>
+<thead>
+<tr>
+<th>方程组</th>
+<th>条件</th>
+<th>结论</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$Ax=0$</td>
+<td>$R(A)&lt;n$</td>
+<td>有非零解（基础解系含 $n-R(A)$ 个向量）</td>
+</tr>
+<tr>
+<td>$Ax=0$</td>
+<td>$R(A)=n$</td>
+<td>只有零解</td>
+</tr>
+<tr>
+<td>$Ax=b$</td>
+<td>$R(A)=R(A,b)=n$</td>
+<td>唯一解</td>
+</tr>
+<tr>
+<td>$Ax=b$</td>
+<td>$R(A)=R(A,b)=r&lt;n$</td>
+<td>无穷多解（通解 = 特解 + 导出组通解）</td>
+</tr>
+<tr>
+<td>$Ax=b$</td>
+<td>$R(A)&lt;R(A,b)$</td>
+<td>无解</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>第 25–28 页为&quot;学在西电 9.2–9.5&quot;随堂测验（截图形式），第 2–3 页为秩的性质&quot;顺口溜&quot;总结（图片形式），未逐条转录。</p>
+</blockquote>
+</div>
+  <div class="post-nav">
+    <a href="/posts/习题课题目汇总/">← 高数习题课题目汇总</a>
+  </div>
+  <p style="margin-top:2rem"><a class="btn" href="/archive/">← 回到归档</a></p>
+</article>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>&copy; 2026 乐延</span>
+    <span>markdown &rarr; html &middot; git push &rarr; live</span>
+  </div>
+</footer>
+</body>
+</html>
